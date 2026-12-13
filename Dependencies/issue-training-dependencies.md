@@ -7,7 +7,6 @@ De eigen CNN en ResNet-18 zijn getraind op een Windows-computer met Visual Studi
 | Wat installeer je? | Waarvoor gebruik je het? | Hoe installeer je het? |
 |---|---|---|
 | Visual Studio Code | Opent en bewerkt de scripts en biedt een ingebouwde terminal. | Download het Windows-installatieprogramma via [de website van VS Code](https://code.visualstudio.com/download). |
-| Python-extensie van Microsoft (`ms-python.python`) | Voegt Python-ondersteuning toe en laat je de Python-omgeving van het project selecteren. | Open **Extensions** met **Ctrl+Shift+X**, zoek **Python** van Microsoft en klik op **Install**. Zie [de Python-extensie](https://marketplace.visualstudio.com/items?itemName=ms-python.python). |
 
 Open de projectmap via **File → Open Folder**. Open daarna een PowerShell-terminal via **Terminal → New Terminal**.
 
