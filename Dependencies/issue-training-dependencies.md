@@ -20,23 +20,12 @@ Open de projectmap via **File → Open Folder**. Open daarna een PowerShell-term
 | ONNX (`onnx`) | Is nodig voor de export en controle van `apple_resnet18_best.onnx`. | `python -m pip install onnx` |
 | NVIDIA-stuurprogramma (alleen voor GPU-training) | Geeft PyTorch toegang tot een ondersteunde NVIDIA-GPU. | Installeer zo nodig het [NVIDIA-stuurprogramma](https://www.nvidia.com/en-us/drivers/) voor je videokaart. |
 
-## Virtuele omgeving maken
-
-Activeer je bestaande `.venv` of maak eerst een nieuwe omgeving met de eerste opdracht.
-
-```powershell
-py -m venv .venv
-.\.venv\Scripts\Activate.ps1
-```
-
-Druk in VS Code op **Ctrl+Shift+P**, kies `Python: Select Interpreter` en selecteer de interpreter in `.venv` (`.venv\Scripts\python.exe`). De editor en de installatiestappen gebruiken dan dezelfde projectomgeving. Zie [Python-omgevingen in VS Code](https://code.visualstudio.com/docs/python/environments).
-
 ## PyTorch en TorchVision installeren
 
 Gebruik de volgende opdracht voor training op de **CPU**.
 
 ```powershell
-python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+python -m pip install torch torchvision
 ```
 
 Voor training op een **NVIDIA-GPU** kies je Windows, Pip, Python en een passende CUDA-versie in de [PyTorch-installatiekiezer](https://pytorch.org/get-started/locally/). Voer de gegenereerde opdracht uit in je virtuele omgeving.
