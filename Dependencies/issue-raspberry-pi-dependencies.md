@@ -11,6 +11,12 @@ Deze instructies gelden voor de cameracheck, de appelclassificatie en de besturi
 | GPIO Zero (`gpiozero`) | Leest de HC-SR04-afstandssensor uit en stuurt de servo's aan. | `python -m pip install gpiozero` |
 | lgpio (`lgpio`) | Geeft GPIO Zero toegang tot de GPIO-pinnen van de Pi. | `python -m pip install lgpio` |
 
+## Eerst ssh remote control access met de Raspberrypi
+
+```bash
+ssh gebruikersnaam@IPaddress of naam van de raspberrypi.local
+```
+
 ## Virtuele omgeving maken
 
 Als je al een werkende `.venv` hebt, ga je naar de projectmap en activeer je die met de laatste opdracht.
