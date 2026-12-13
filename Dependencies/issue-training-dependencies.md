@@ -18,7 +18,7 @@ Open de projectmap via **File → Open Folder**. Open daarna een PowerShell-term
 | PyTorch (`torch`) | Traint beide modellen. Levert onder meer AdamW, de cross-entropieverliesfunctie en de functie voor export naar ONNX. | Installeer samen met TorchVision. Gebruik de CPU-opdracht hieronder of kies de CUDA-versie voor een NVIDIA-GPU. |
 | TorchVision (`torchvision`) | Laadt en bewerkt de afbeeldingen en levert ResNet-18 met de voorgetrainde ImageNet-gewichten. | Installeer samen met PyTorch met dezelfde opdracht. |
 | ONNX (`onnx`) | Is nodig voor de export en controle van `apple_resnet18_best.onnx`. | `python -m pip install onnx` |
-| NVIDIA-stuurprogramma (alleen voor GPU-training) | Geeft PyTorch toegang tot een ondersteunde NVIDIA-GPU. | Installeer zo nodig het [NVIDIA-stuurprogramma](https://www.nvidia.com/en-us/drivers/) voor je videokaart. |
+| NVIDIA-stuurprogramma (alleen voor GPU-training) | Geeft PyTorch toegang tot een ondersteunde NVIDIA-GPU. |  |
 
 ## PyTorch en TorchVision installeren
 
