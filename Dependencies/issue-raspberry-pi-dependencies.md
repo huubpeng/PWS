@@ -19,6 +19,11 @@ ssh gebruikersnaam@IPaddress of naam van de raspberrypi.local
 ```
 
 ## Virtuele omgeving maken
+Als eerst maak je een map waar al je bestanden inkomen. Dit doe je met de opdracht hieronder:
+
+```bash
+mkdir naam van de map
+```
 
 Als je al een werkende `.venv` hebt, ga je naar de projectmap en activeer je die met de laatste opdracht.
 
