@@ -22,7 +22,7 @@ ssh gebruikersnaam@IPaddress of naam van de raspberrypi.local
 Als je al een werkende `.venv` hebt, ga je naar de projectmap en activeer je die met de laatste opdracht.
 
 ```bash
-cd /home/mauro/apple-sorting
+cd /home/mauro/apple-sorting (voer je eigen map naam)
 python3 -m venv .venv
 source .venv/bin/activate
 ```
