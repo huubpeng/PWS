@@ -14,6 +14,7 @@ Deze instructies gelden voor de cameracheck, de appelclassificatie en de besturi
 ## Eerst ssh remote control access met de Raspberrypi
 
 ```bash
+In powershell
 ssh gebruikersnaam@IPaddress of naam van de raspberrypi.local
 ```
 
