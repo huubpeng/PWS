@@ -30,7 +30,7 @@ ECHO_GPIO = 24               # HC-SR04 ECHO: physical 18 via divider
 BUFFER_OPEN_DEG = 30
 BUFFER_BLOCK_DEG = 180      # +120 degrees on detection
 SORTER_FRESH_DEG = 45        # rest position; fresh apples pass straight through
-SORTER_ROTTEN_DEG = 135      # +90 degrees for a rotten apple
+SORTER_ROTTEN_DEG = 180      # +90 degrees for a rotten apple
 # Set the pulse widths for 0 and 180 degrees from each servo's specifications.
 BUFFER_PULSES_MS = (1.0, 2.0)
 SORTER_PULSES_MS = (1.0, 2.0)
